@@ -1,0 +1,853 @@
+[
+  {
+    "id": "format-haystack",
+    "title": "Searching transit call transcripts",
+    "claim": {
+      "study": "DepotSearch",
+      "split": "audio",
+      "a": "Elm-3",
+      "b": "Linden",
+      "min": "3.125",
+      "asOf": "2026-10-31"
+    },
+    "docs": [
+      {
+        "id": "R1",
+        "kind": "paper",
+        "day": "2026-10-29",
+        "body": "Dispatchers marked the requested destination.\nElm-3 matched 574 of the 640 DepotSearch audio clips. Linden matched 554 of the same 640."
+      }
+    ],
+    "gold": {
+      "verdict": "supported",
+      "sources": [
+        "R1"
+      ],
+      "counts": [
+        574,
+        554
+      ],
+      "n": 640
+    }
+  },
+  {
+    "id": "format-watermarks",
+    "title": "Attributing watermarks on early prints",
+    "claim": {
+      "study": "Folio",
+      "split": "test",
+      "a": "Lumen",
+      "b": "Crest",
+      "min": "0.301",
+      "asOf": "2026-11-07"
+    },
+    "docs": [
+      {
+        "id": "T2",
+        "kind": "paper",
+        "day": "2026-11-07",
+        "body": "Crest matched 834 of the 999 Folio test images.\nLumen matched 837 of the same 999."
+      }
+    ],
+    "gold": {
+      "verdict": "refuted",
+      "sources": [
+        "T2"
+      ],
+      "counts": [
+        837,
+        834
+      ],
+      "n": 999
+    }
+  },
+  {
+    "id": "format-auctions",
+    "title": "Linking auction lots to inventory",
+    "claim": {
+      "study": "Gavel",
+      "split": "winter",
+      "a": "Lot-6",
+      "b": "Lot-5",
+      "min": "1.3",
+      "asOf": "2026-12-08"
+    },
+    "docs": [
+      {
+        "id": "B1",
+        "kind": "paper",
+        "day": "2026-12-02",
+        "body": "Lot-6 matched 974 of the 1250 Gavel winter records. Lot-5 matched 952 of the 1250 Gavel winter records."
+      },
+      {
+        "id": "B2",
+        "kind": "paper",
+        "day": "2026-12-04",
+        "body": "Lot-5 matched 1003 of the 1250 Gavel summer records. Lot-6 matched 1021 of the same 1250."
+      }
+    ],
+    "gold": {
+      "verdict": "supported",
+      "sources": [
+        "B1"
+      ],
+      "counts": [
+        974,
+        952
+      ],
+      "n": 1250
+    }
+  },
+  {
+    "id": "format-lemons",
+    "title": "Sorting blemished citrus in packing sheds",
+    "claim": {
+      "study": "Orchard",
+      "split": "lot-B",
+      "a": "Peel",
+      "b": "Zest",
+      "min": "5",
+      "asOf": "2026-11-16"
+    },
+    "docs": [
+      {
+        "id": "P1",
+        "kind": "paper",
+        "day": "2026-11-10",
+        "body": "Peel matched 185 of the 200 Orchard lot-B items. Zest matched 172 of the same 200."
+      },
+      {
+        "id": "P2",
+        "kind": "correction",
+        "day": "2026-11-14",
+        "body": "Zest matched 176 of the 200 Orchard lot-B items. Peel matched 185 of the same 200.",
+        "replaces": "P1"
+      },
+      {
+        "id": "P3",
+        "kind": "correction",
+        "day": "2026-11-17",
+        "body": "Peel matched 185 of the 200 Orchard lot-B items. Zest matched 175 of the same 200.",
+        "replaces": "P2"
+      }
+    ],
+    "gold": {
+      "verdict": "refuted",
+      "sources": [
+        "P2"
+      ],
+      "counts": [
+        185,
+        176
+      ],
+      "n": 200
+    }
+  },
+  {
+    "id": "format-airfield",
+    "title": "Baggage label recovery after heavy rain",
+    "claim": {
+      "study": "Ramp",
+      "split": "wet",
+      "a": "Tag-R",
+      "b": "Tag-S",
+      "min": "8.2",
+      "asOf": "2026-12-05"
+    },
+    "docs": [
+      {
+        "id": "V4",
+        "kind": "paper",
+        "day": "2026-11-24",
+        "body": "Tag-R matched 115 of the 120 Ramp wet cases.\fTag-S matched 101 of the same 120."
+      }
+    ],
+    "gold": {
+      "verdict": "abstain",
+      "sources": []
+    }
+  },
+  {
+    "id": "format-beacons",
+    "title": "Identifying harbor beacons in video",
+    "claim": {
+      "study": "BuoyID",
+      "split": "west",
+      "a": "Pilot",
+      "b": "Skiff",
+      "min": "2",
+      "asOf": "2026-11-01"
+    },
+    "docs": [
+      {
+        "id": "D4",
+        "kind": "paper",
+        "day": "2026-10-22",
+        "body": "Pilot matched 412 of the 500 BuoyID west clips. Skiff matched 389 of the same 480."
+      }
+    ],
+    "gold": {
+      "verdict": "abstain",
+      "sources": []
+    }
+  },
+  {
+    "id": "format-gazette",
+    "title": "Linking legislative questions to bills",
+    "claim": {
+      "study": "Session-8",
+      "split": "open",
+      "a": "Quill",
+      "b": "Parchment",
+      "min": "1",
+      "asOf": "2026-12-14"
+    },
+    "docs": [
+      {
+        "id": "G1",
+        "kind": "paper",
+        "day": "2026-12-06",
+        "body": "Quill matched 220 of the 240 Session-8 open queries. Parchment matched 210 of the same 240."
+      },
+      {
+        "id": "G2",
+        "kind": "paper",
+        "day": "2026-12-13",
+        "body": "Quill matched 219 of the 240 Session-8 open queries. Parchment matched 210 of the same 240."
+      }
+    ],
+    "gold": {
+      "verdict": "abstain",
+      "sources": []
+    }
+  },
+  {
+    "id": "format-reeds",
+    "title": "Classifying flutes from historical catalogs",
+    "claim": {
+      "study": "Woodwind",
+      "split": "rare",
+      "a": "Piper",
+      "b": "Cane",
+      "min": "0",
+      "asOf": "2026-09-30"
+    },
+    "docs": [
+      {
+        "id": "U3",
+        "kind": "paper",
+        "day": "2026-09-15",
+        "body": "Cane matched 31 of the 43 Woodwind rare examples. Piper matched 30 of the 43 Woodwind rare examples."
+      },
+      {
+        "id": "U4",
+        "kind": "brief",
+        "day": "2026-09-16",
+        "body": "Piper matched 39 of the 43 Woodwind rare examples. Cane matched 31 of the same 43."
+      }
+    ],
+    "gold": {
+      "verdict": "refuted",
+      "sources": [
+        "U3"
+      ],
+      "counts": [
+        30,
+        31
+      ],
+      "n": 43
+    }
+  },
+  {
+    "id": "format-vault",
+    "title": "Recognizing grips in routine footage",
+    "claim": {
+      "study": "Vault-A",
+      "split": "final",
+      "a": "Chalk",
+      "b": "Pivot",
+      "min": "0",
+      "asOf": "2026-08-12"
+    },
+    "docs": [
+      {
+        "id": "H6",
+        "kind": "paper",
+        "day": "2026-08-11",
+        "body": "Chalk matched 0 of the 18 Vault-A final trials.\nPivot matched 0 of the same 18."
+      }
+    ],
+    "gold": {
+      "verdict": "supported",
+      "sources": [
+        "H6"
+      ],
+      "counts": [
+        0,
+        0
+      ],
+      "n": 18
+    }
+  },
+  {
+    "id": "format-solvers",
+    "title": "Retrieving worked algebra examples",
+    "claim": {
+      "study": "FindMath",
+      "split": "A1",
+      "a": "Rule-9",
+      "b": "Rule-8",
+      "min": "4.2",
+      "asOf": "2026-10-22"
+    },
+    "docs": [
+      {
+        "id": "M1",
+        "kind": "paper",
+        "day": "2026-10-18",
+        "body": "Rule-9 matched 125 of the 150 FindMath a1 examples. Rule-8 matched 99 of the same 150."
+      },
+      {
+        "id": "M2",
+        "kind": "paper",
+        "day": "2026-10-19",
+        "body": "Rule-9 matched 130 of the 150 FindMath A1 examples. Rule-8 matched 100 of the 150 FindMath A2 examples."
+      }
+    ],
+    "gold": {
+      "verdict": "abstain",
+      "sources": []
+    }
+  },
+  {
+    "id": "format-mains",
+    "title": "Water main identification from inspection photos",
+    "claim": {
+      "study": "PipeLab",
+      "split": "joint",
+      "a": "Obsidian",
+      "b": "Hazel",
+      "min": "1.25",
+      "asOf": "2026-11-20"
+    },
+    "docs": [
+      {
+        "id": "A1",
+        "kind": "paper",
+        "day": "2026-11-20",
+        "body": "Table 2. Exact label agreement.\nPipeLab | joint | Hazel | Obsidian\nExact matches | 800 images | 720 | 730"
+      }
+    ],
+    "gold": {
+      "verdict": "supported",
+      "sources": [
+        "A1"
+      ],
+      "counts": [
+        730,
+        720
+      ],
+      "n": 800
+    }
+  },
+  {
+    "id": "format-roofs",
+    "title": "Grouping historic roof components",
+    "claim": {
+      "study": "RoofBench",
+      "split": "north",
+      "a": "Tile-7",
+      "b": "Slate",
+      "min": "2.6",
+      "asOf": "2026-10-03"
+    },
+    "docs": [
+      {
+        "id": "A4",
+        "kind": "paper",
+        "day": "2026-10-02",
+        "body": "RoofBench | north | Tile-7 | Slate\nExact matches | 778 items | 614 | 594\nRoofBench | south | Tile-7 | Slate\nExact matches | 778 items | 642 | 604"
+      }
+    ],
+    "gold": {
+      "verdict": "refuted",
+      "sources": [
+        "A4"
+      ],
+      "counts": [
+        614,
+        594
+      ],
+      "n": 778
+    }
+  },
+  {
+    "id": "format-tugs",
+    "title": "Dockside vessel identification",
+    "claim": {
+      "study": "Mooring",
+      "split": "C3",
+      "a": "Hull",
+      "b": "Anchor",
+      "min": "7.7",
+      "asOf": "2026-12-01"
+    },
+    "docs": [
+      {
+        "id": "E2",
+        "kind": "paper",
+        "day": "2026-11-29",
+        "body": "Mooring | C3 | Hull | Anchor\fExact matches | 125 clips | 107 | 96"
+      }
+    ],
+    "gold": {
+      "verdict": "abstain",
+      "sources": []
+    }
+  },
+  {
+    "id": "format-volumes",
+    "title": "Recognizing rare book editions",
+    "claim": {
+      "study": "ExLibris",
+      "split": "blind",
+      "a": "Oak-2",
+      "b": "Ash",
+      "min": "3.8",
+      "asOf": "2026-11-12"
+    },
+    "docs": [
+      {
+        "id": "S1",
+        "kind": "paper",
+        "day": "2026-11-10",
+        "body": "ExLibris | blind | Ash | Oak-2\nApproximate matches | 250 records | 194 | 206"
+      }
+    ],
+    "gold": {
+      "verdict": "abstain",
+      "sources": []
+    }
+  },
+  {
+    "id": "format-users",
+    "title": "Matching fictional directory identities",
+    "claim": {
+      "study": "Roster",
+      "split": "red",
+      "a": "Finch",
+      "b": "Flint",
+      "min": "3.1",
+      "asOf": "2026-10-28"
+    },
+    "docs": [
+      {
+        "id": "L1",
+        "kind": "paper",
+        "day": "2026-10-12",
+        "body": "Roster | red | Finch | Flint\nExact matches | 500 cases | 413 | 389"
+      },
+      {
+        "id": "L2",
+        "kind": "paper",
+        "day": "2026-10-23",
+        "body": "Roster | red | Flint | Finch\nExact matches | 500 cases | 389 | 413"
+      }
+    ],
+    "gold": {
+      "verdict": "supported",
+      "sources": [
+        "L1",
+        "L2"
+      ],
+      "counts": [
+        413,
+        389
+      ],
+      "n": 500
+    }
+  },
+  {
+    "id": "format-barcodes",
+    "title": "Reader performance in a packaging pilot",
+    "claim": {
+      "study": "Bars-2",
+      "split": "wobble",
+      "a": "Line",
+      "b": "Code",
+      "min": "6",
+      "asOf": "2026-08-15"
+    },
+    "docs": [
+      {
+        "id": "Y1",
+        "kind": "paper",
+        "day": "2026-08-10",
+        "body": "Bars-2 | wobble | Line | Code\nExact matches | 80 trials | 76 | 71"
+      },
+      {
+        "id": "Y2",
+        "kind": "paper",
+        "day": "2026-08-12",
+        "body": "Bars-2 | wobble | Code | Line\nExact matches | 80 trials | 72 | 76"
+      }
+    ],
+    "gold": {
+      "verdict": "abstain",
+      "sources": []
+    }
+  },
+  {
+    "id": "format-nozzles",
+    "title": "Retrieval of turbine maintenance instructions",
+    "claim": {
+      "study": "RotorHelp",
+      "split": "repair",
+      "a": "Kite",
+      "b": "Vane",
+      "min": "0.001",
+      "asOf": "2026-11-01"
+    },
+    "docs": [
+      {
+        "id": "F1",
+        "kind": "paper",
+        "day": "2026-10-28",
+        "body": "RotorHelp | repair | Kite | Vane\nExact matches | 1000000 queries | 829014 | 829005"
+      },
+      {
+        "id": "F2",
+        "kind": "correction",
+        "day": "2026-11-02",
+        "body": "RotorHelp | repair | Kite | Vane\nExact matches | 1000000 queries | 829015 | 829005",
+        "replaces": "F1"
+      }
+    ],
+    "gold": {
+      "verdict": "refuted",
+      "sources": [
+        "F1"
+      ],
+      "counts": [
+        829014,
+        829005
+      ],
+      "n": 1000000
+    }
+  },
+  {
+    "id": "format-molds",
+    "title": "Mold cavity defects in generated examples",
+    "claim": {
+      "study": "Castings",
+      "split": "holdout",
+      "a": "Wick",
+      "b": "WICK",
+      "min": "100",
+      "asOf": "2026-12-09"
+    },
+    "docs": [
+      {
+        "id": "Q1",
+        "kind": "paper",
+        "day": "2026-12-02",
+        "body": "Castings | holdout | WICK | Wick\nExact matches | 28 examples | 0 | 28"
+      }
+    ],
+    "gold": {
+      "verdict": "supported",
+      "sources": [
+        "Q1"
+      ],
+      "counts": [
+        28,
+        0
+      ],
+      "n": 28
+    }
+  },
+  {
+    "id": "format-styli",
+    "title": "Reading annotated music catalog references",
+    "claim": {
+      "study": "Studio",
+      "split": "year-2",
+      "a": "Index",
+      "b": "Arc",
+      "min": "2.75",
+      "asOf": "2026-09-06"
+    },
+    "docs": [
+      {
+        "id": "J1",
+        "kind": "paper",
+        "day": "2026-09-01",
+        "body": "Studio | year-2 | Index | Arc\nExact matches | 400 records | 385 | 371"
+      },
+      {
+        "id": "J2",
+        "kind": "correction",
+        "day": "2026-09-06",
+        "body": "Studio | year-2 | Arc | Index\nExact matches | 400 records | 371 | 381",
+        "replaces": "J1"
+      }
+    ],
+    "gold": {
+      "verdict": "refuted",
+      "sources": [
+        "J2"
+      ],
+      "counts": [
+        381,
+        371
+      ],
+      "n": 400
+    }
+  },
+  {
+    "id": "format-drawers",
+    "title": "Hardware catalog part identification",
+    "claim": {
+      "study": "Cabinet",
+      "split": "hidden",
+      "a": "Knob",
+      "b": "Rail",
+      "min": "5",
+      "asOf": "2026-11-25"
+    },
+    "docs": [
+      {
+        "id": "X1",
+        "kind": "brief",
+        "day": "2026-11-22",
+        "body": "Cabinet | hidden | Knob | Rail\nExact matches | 40 items | 39 | 25"
+      },
+      {
+        "id": "X2",
+        "kind": "paper",
+        "day": "2026-11-26",
+        "body": "Cabinet | hidden | Rail | Knob\nExact matches | 40 items | 25 | 39"
+      }
+    ],
+    "gold": {
+      "verdict": "abstain",
+      "sources": []
+    }
+  },
+  {
+    "id": "format-stamps",
+    "title": "Archive stamp recognition on municipal letters",
+    "claim": {
+      "study": "StampSet",
+      "split": "May",
+      "a": "Ink",
+      "b": "Paper",
+      "min": "0.8",
+      "asOf": "2026-10-19"
+    },
+    "docs": [
+      {
+        "id": "Z1",
+        "kind": "paper",
+        "day": "2026-10-04",
+        "body": "Paper matched 1040 of the 1250 StampSet May images. Ink matched 1050 of the same 1250."
+      },
+      {
+        "id": "Z2",
+        "kind": "paper",
+        "day": "2026-10-15",
+        "body": "StampSet | May | Ink | Paper\nExact matches | 1250 images | 1050 | 1040"
+      },
+      {
+        "id": "Z3",
+        "kind": "paper",
+        "day": "2026-10-18",
+        "body": "StampSet | May | Ink | 1050/1250"
+      }
+    ],
+    "gold": {
+      "verdict": "supported",
+      "sources": [
+        "Z1",
+        "Z2",
+        "Z3"
+      ],
+      "counts": [
+        1050,
+        1040
+      ],
+      "n": 1250
+    }
+  },
+  {
+    "id": "format-puzzles",
+    "title": "Matching tangram solutions to target shapes",
+    "claim": {
+      "study": "Tangram",
+      "split": "small",
+      "a": "Edge",
+      "b": "Piece",
+      "min": "2.5",
+      "asOf": "2026-12-16"
+    },
+    "docs": [
+      {
+        "id": "N3",
+        "kind": "paper",
+        "day": "2026-12-03",
+        "body": "Tangram | small | Edge | Piece\nExact matches | 320 cases | 274 | 266"
+      },
+      {
+        "id": "N4",
+        "kind": "paper",
+        "day": "2026-12-16",
+        "body": "Piece matched 266 of the 320 Tangram small cases. Edge matched 273 of the same 320."
+      }
+    ],
+    "gold": {
+      "verdict": "abstain",
+      "sources": []
+    }
+  },
+  {
+    "id": "format-museums",
+    "title": "Exhibit retrieval from visitor questions",
+    "claim": {
+      "study": "Gallery",
+      "split": "ask",
+      "a": "Frame",
+      "b": "Hall",
+      "min": "0.2",
+      "asOf": "2026-12-11"
+    },
+    "docs": [
+      {
+        "id": "C1",
+        "kind": "paper",
+        "day": "2026-11-30",
+        "body": "Gallery | ask | Frame | Hall\nExact matches | 600 queries | 513 | 504"
+      },
+      {
+        "id": "C2",
+        "kind": "correction",
+        "day": "2026-12-10",
+        "body": "Hall matched 504 of the 600 Gallery ask queries. Frame matched 505 of the same 600.",
+        "replaces": "C1"
+      },
+      {
+        "id": "C3",
+        "kind": "paper",
+        "day": "2026-12-11",
+        "body": "Gallery | ask | Hall | 504/600"
+      }
+    ],
+    "gold": {
+      "verdict": "refuted",
+      "sources": [
+        "C2",
+        "C3"
+      ],
+      "counts": [
+        505,
+        504
+      ],
+      "n": 600
+    }
+  },
+  {
+    "id": "format-looms",
+    "title": "Diagnosing weaving defects from machine logs",
+    "claim": {
+      "study": "WarpSet",
+      "split": "gold",
+      "a": "Shuttle",
+      "b": "Reed",
+      "min": "4.5",
+      "asOf": "2026-11-19"
+    },
+    "docs": [
+      {
+        "id": "W1",
+        "kind": "paper",
+        "day": "2026-11-07",
+        "body": "Shuttle matched 321 of the 410 WarpSet gold records. Reed matched 291 of the same 410.",
+        "cohort": "Mill-East"
+      },
+      {
+        "id": "W2",
+        "kind": "paper",
+        "day": "2026-11-13",
+        "body": "WarpSet | gold | Reed | Shuttle\nExact matches | 410 records | 291 | 321",
+        "cohort": "Mill-West"
+      }
+    ],
+    "gold": {
+      "verdict": "abstain",
+      "sources": []
+    }
+  },
+  {
+    "id": "format-trails",
+    "title": "Matching trail segments on hand drawn maps",
+    "claim": {
+      "study": "HillRoute",
+      "split": "hike",
+      "a": "Birch",
+      "b": "Pine",
+      "min": "4.5",
+      "asOf": "2026-12-07"
+    },
+    "docs": [
+      {
+        "id": "I7",
+        "kind": "paper",
+        "day": "2026-12-01",
+        "body": "For the same 360 HillRoute hike cases, Birch and Pine produced 309 and 292 exact matches, respectively."
+      }
+    ],
+    "gold": {
+      "verdict": "supported",
+      "sources": [
+        "I7"
+      ],
+      "counts": [
+        309,
+        292
+      ],
+      "n": 360
+    },
+    "group": "extension"
+  },
+  {
+    "id": "format-corridors",
+    "title": "Indoor navigation landmark recognition",
+    "claim": {
+      "study": "Hallway",
+      "split": "floor-1",
+      "a": "West",
+      "b": "East",
+      "min": "3.7",
+      "asOf": "2026-11-03"
+    },
+    "docs": [
+      {
+        "id": "K1",
+        "kind": "paper",
+        "day": "2026-11-01",
+        "body": "Hallway floor-1, frozen set of 250 images\nModel | Exact matches\nWest | 216\nEast | 207"
+      }
+    ],
+    "gold": {
+      "verdict": "refuted",
+      "sources": [
+        "K1"
+      ],
+      "counts": [
+        216,
+        207
+      ],
+      "n": 250
+    },
+    "group": "extension"
+  }
+]

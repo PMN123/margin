@@ -1,0 +1,15 @@
+LANTERN   /   RESEARCH NOTE 02
+Evaluation of caption alignment
+18 December 2026
+
+Correction to report P1
+Duplicate matches were included in Finch’s total.
+This notice replaces the full results table.
+
+TABLE 2    /    CORRECTED RESULTS
+Study | Split | Aligner | Exact matches
+
+Lantern | holdout | Finch | 164/200
+Lantern | holdout | Heron | 158/200
+
+Each aligner was evaluated on the same 200 clips.

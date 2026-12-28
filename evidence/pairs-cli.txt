@@ -1,0 +1,8 @@
+Margin / regression · 34 unique paired cases
+Guarded only 18 · BM25 only 0 · both 16 · neither 0
+REFUTED · ≈ 52.941176470588 pp vs 53 pp
+[Pairs L3] Margin | regression | Guarded | 34/34
+[Pairs L4] Margin | regression | BM25 | 16/34
+16 single-case omissions reverse the verdict. CSV lines: 4, 5, 7, 8, 13, 16, 17, 19, 21, 26, 28, 29, 32, 33, 34, 35
+Future AGI · Citations 2/2 · source checks pass · arithmetic pass
+TraceAI · 10 local spans · no reference verdict supplied

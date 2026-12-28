@@ -1,0 +1,407 @@
+{
+  "claim": {
+    "study": "Lantern",
+    "split": "holdout",
+    "a": "Finch",
+    "b": "Heron",
+    "min": "5",
+    "asOf": "2026-12-20"
+  },
+  "response": {
+    "verdict": "refuted",
+    "delta": "3",
+    "diff": 6,
+    "n": 200,
+    "counts": [
+      164,
+      158
+    ],
+    "exact": true,
+    "citations": [
+      {
+        "id": "C2",
+        "page": 2,
+        "line": 5,
+        "endLine": 5,
+        "format": "row",
+        "column": 4,
+        "quote": "Lantern | holdout | Finch | 164/200",
+        "model": "Finch",
+        "hits": 164,
+        "n": 200,
+        "unit": null,
+        "valid": true,
+        "route": "archive",
+        "cohort": null
+      },
+      {
+        "id": "C2",
+        "page": 2,
+        "line": 6,
+        "endLine": 6,
+        "format": "row",
+        "column": 4,
+        "quote": "Lantern | holdout | Heron | 158/200",
+        "model": "Heron",
+        "hits": 158,
+        "n": 200,
+        "unit": null,
+        "valid": true,
+        "route": "archive",
+        "cohort": null
+      }
+    ],
+    "sources": [
+      "C2"
+    ],
+    "reason": "The exact gap falls below the 5 point threshold.",
+    "mode": "guarded",
+    "steps": [
+      {
+        "tool": "catalog",
+        "detail": "Cutoff 2026-12-20",
+        "result": "2 of 2 documents in time",
+        "ok": true
+      },
+      {
+        "tool": "read",
+        "detail": "P1 · primary",
+        "result": "2 page(s)",
+        "ok": true
+      },
+      {
+        "tool": "read",
+        "detail": "C2 · primary",
+        "result": "ENOENT · primary/C2.txt",
+        "ok": false
+      },
+      {
+        "tool": "rank",
+        "detail": "BM25 over available copies",
+        "result": "P1 1.42",
+        "ok": true
+      },
+      {
+        "tool": "propose",
+        "detail": "First match per model",
+        "result": "supported · 8 pp from P1",
+        "ok": true
+      },
+      {
+        "tool": "resolve",
+        "detail": "Follow full replacements and exclude briefs",
+        "result": "Current sources: C2",
+        "ok": true
+      },
+      {
+        "tool": "read",
+        "detail": "C2 · archive",
+        "result": "2 page(s)",
+        "ok": true
+      },
+      {
+        "tool": "extract",
+        "detail": "C2 · Bind study, split, sample and methods",
+        "result": "row p.2 L5 · Finch 164/200 · row p.2 L6 · Heron 158/200",
+        "ok": true
+      },
+      {
+        "tool": "verify",
+        "detail": "Check agreement, denominators and exact inequality",
+        "result": "The exact gap falls below the 5 point threshold.",
+        "ok": true
+      },
+      {
+        "tool": "handoff",
+        "detail": "Editorial decision",
+        "result": "refuted · The exact gap falls below the 5 point threshold.",
+        "ok": true
+      }
+    ],
+    "active": [
+      "C2"
+    ],
+    "observations": [
+      {
+        "id": "C2",
+        "page": 2,
+        "line": 5,
+        "endLine": 5,
+        "format": "row",
+        "column": 4,
+        "quote": "Lantern | holdout | Finch | 164/200",
+        "model": "Finch",
+        "hits": 164,
+        "n": 200,
+        "unit": null,
+        "valid": true,
+        "route": "archive",
+        "cohort": null
+      },
+      {
+        "id": "C2",
+        "page": 2,
+        "line": 6,
+        "endLine": 6,
+        "format": "row",
+        "column": 4,
+        "quote": "Lantern | holdout | Heron | 158/200",
+        "model": "Heron",
+        "hits": 158,
+        "n": 200,
+        "unit": null,
+        "valid": true,
+        "route": "archive",
+        "cohort": null
+      }
+    ],
+    "proposal": {
+      "verdict": "supported",
+      "delta": "8",
+      "diff": 16,
+      "n": 200,
+      "counts": [
+        174,
+        158
+      ],
+      "exact": true,
+      "citations": [
+        {
+          "id": "P1",
+          "page": 2,
+          "line": 3,
+          "endLine": 3,
+          "format": "row",
+          "column": 4,
+          "quote": "Lantern | holdout | Finch | 174/200",
+          "model": "Finch",
+          "hits": 174,
+          "n": 200,
+          "unit": null,
+          "valid": true,
+          "route": "primary",
+          "cohort": null
+        },
+        {
+          "id": "P1",
+          "page": 2,
+          "line": 4,
+          "endLine": 4,
+          "format": "row",
+          "column": 4,
+          "quote": "Lantern | holdout | Heron | 158/200",
+          "model": "Heron",
+          "hits": 158,
+          "n": 200,
+          "unit": null,
+          "valid": true,
+          "route": "primary",
+          "cohort": null
+        }
+      ],
+      "sources": [
+        "P1"
+      ],
+      "reason": "The exact gap meets the 5 point threshold."
+    }
+  },
+  "scores": {
+    "decision": 1,
+    "sources": 1,
+    "quotes": [
+      true,
+      true
+    ],
+    "grounded": true,
+    "arithmetic": true,
+    "pass": true
+  },
+  "spans": [
+    {
+      "name": "catalog",
+      "traceId": "8ba661cff48d4f0fb259c39f45217398",
+      "id": "9db136b08e424abf",
+      "parent": "4f17edbc3b844901",
+      "durationUs": 129,
+      "attributes": {
+        "detail": "Cutoff 2026-12-20",
+        "fi.span.kind": "RETRIEVER",
+        "result": "2 of 2 documents in time"
+      },
+      "status": {
+        "code": 0
+      }
+    },
+    {
+      "name": "read",
+      "traceId": "8ba661cff48d4f0fb259c39f45217398",
+      "id": "804d9729311648c5",
+      "parent": "4f17edbc3b844901",
+      "durationUs": 149,
+      "attributes": {
+        "detail": "P1 · primary",
+        "fi.span.kind": "RETRIEVER",
+        "result": "2 page(s)"
+      },
+      "status": {
+        "code": 0
+      }
+    },
+    {
+      "name": "read",
+      "traceId": "8ba661cff48d4f0fb259c39f45217398",
+      "id": "ced0c64db8da4474",
+      "parent": "4f17edbc3b844901",
+      "durationUs": 138,
+      "attributes": {
+        "detail": "C2 · primary",
+        "fi.span.kind": "RETRIEVER"
+      },
+      "status": {
+        "code": 2,
+        "message": "ENOENT · primary/C2.txt"
+      }
+    },
+    {
+      "name": "rank",
+      "traceId": "8ba661cff48d4f0fb259c39f45217398",
+      "id": "e1dcec0c57bd492a",
+      "parent": "4f17edbc3b844901",
+      "durationUs": 171,
+      "attributes": {
+        "detail": "BM25 over available copies",
+        "fi.span.kind": "RETRIEVER",
+        "result": "P1 1.42"
+      },
+      "status": {
+        "code": 0
+      }
+    },
+    {
+      "name": "propose",
+      "traceId": "8ba661cff48d4f0fb259c39f45217398",
+      "id": "5e9e7af15e3e4b5e",
+      "parent": "4f17edbc3b844901",
+      "durationUs": 289,
+      "attributes": {
+        "detail": "First match per model",
+        "fi.span.kind": "TOOL",
+        "result": "supported · 8 pp from P1"
+      },
+      "status": {
+        "code": 0
+      }
+    },
+    {
+      "name": "resolve",
+      "traceId": "8ba661cff48d4f0fb259c39f45217398",
+      "id": "49b67df4033b4441",
+      "parent": "4f17edbc3b844901",
+      "durationUs": 57,
+      "attributes": {
+        "detail": "Follow full replacements and exclude briefs",
+        "fi.span.kind": "TOOL",
+        "result": "Current sources: C2"
+      },
+      "status": {
+        "code": 0
+      }
+    },
+    {
+      "name": "read",
+      "traceId": "8ba661cff48d4f0fb259c39f45217398",
+      "id": "f80b5a1220b34dcf",
+      "parent": "4f17edbc3b844901",
+      "durationUs": 459,
+      "attributes": {
+        "detail": "C2 · archive",
+        "fi.span.kind": "RETRIEVER",
+        "result": "2 page(s)"
+      },
+      "status": {
+        "code": 0
+      }
+    },
+    {
+      "name": "extract",
+      "traceId": "8ba661cff48d4f0fb259c39f45217398",
+      "id": "146ca9f4358f4dcc",
+      "parent": "4f17edbc3b844901",
+      "durationUs": 498,
+      "attributes": {
+        "detail": "C2 · Bind study, split, sample and methods",
+        "fi.span.kind": "TOOL",
+        "result": "row p.2 L5 · Finch 164/200 · row p.2 L6 · Heron 158/200"
+      },
+      "status": {
+        "code": 0
+      }
+    },
+    {
+      "name": "verify",
+      "traceId": "8ba661cff48d4f0fb259c39f45217398",
+      "id": "20fbccbb78874db8",
+      "parent": "4f17edbc3b844901",
+      "durationUs": 75,
+      "attributes": {
+        "detail": "Check agreement, denominators and exact inequality",
+        "fi.span.kind": "TOOL",
+        "result": "The exact gap falls below the 5 point threshold."
+      },
+      "status": {
+        "code": 0
+      }
+    },
+    {
+      "name": "handoff",
+      "traceId": "8ba661cff48d4f0fb259c39f45217398",
+      "id": "16579460bf5946ee",
+      "parent": "4f17edbc3b844901",
+      "durationUs": 14,
+      "attributes": {
+        "detail": "Editorial decision",
+        "fi.span.kind": "TOOL",
+        "result": "refuted · The exact gap falls below the 5 point threshold."
+      },
+      "status": {
+        "code": 0
+      }
+    },
+    {
+      "name": "evaluate",
+      "traceId": "8ba661cff48d4f0fb259c39f45217398",
+      "id": "fce70403b28b47e0",
+      "parent": "4f17edbc3b844901",
+      "durationUs": 2200,
+      "attributes": {
+        "fi.span.kind": "EVALUATOR",
+        "detail": "Future AGI · local equals and contains",
+        "eval.pass": true,
+        "eval.verdict": 1,
+        "eval.sources": 1,
+        "eval.quote_count": 2,
+        "eval.local": true,
+        "result": "Verdict 1/1 · sources 1/1 · citations 2/2 · pass"
+      },
+      "status": {
+        "code": 0
+      }
+    },
+    {
+      "name": "margin.guarded",
+      "traceId": "8ba661cff48d4f0fb259c39f45217398",
+      "id": "4f17edbc3b844901",
+      "parent": null,
+      "durationUs": 7143,
+      "attributes": {
+        "case.id": "correction",
+        "fi.span.kind": "AGENT",
+        "verdict": "refuted",
+        "eval.pass": true
+      },
+      "status": {
+        "code": 0
+      }
+    }
+  ]
+}

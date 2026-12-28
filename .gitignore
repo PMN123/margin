@@ -1,0 +1,11 @@
+node_modules/
+.cache/
+.local/
+guide.pdf
+*.tmp
+__pycache__/
+.DS_Store
+.env
+.env.*
+margin-review.json
+!evidence/margin-review.json

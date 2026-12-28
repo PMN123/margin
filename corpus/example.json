@@ -1,0 +1,9 @@
+{
+  "claim": {"study":"Mica","split":"test","a":"Owl","b":"Jay","min":"4.5","asOf":"2026-12-21"},
+  "docs": [
+    {"id":"R7","day":"2026-12-08","kind":"paper","cohort":"clips-40",
+     "body":"Synthetic alignment study\fMica | test | Owl | 35/40\nMica | test | Jay | 33/40"},
+    {"id":"N8","day":"2026-12-20","kind":"correction","replaces":"R7","cohort":"clips-40",
+     "body":"Corrected full table\nMica | test | Owl | 34/40\nMica | test | Jay | 33/40"}
+  ]
+}

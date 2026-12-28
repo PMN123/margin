@@ -1,0 +1,291 @@
+{
+  "format-trails": {
+    "expected": "supported",
+    "observed": "abstain",
+    "reason": "I7 p.1 L1 · Ambiguous number in prose. Supply the study, split and sample in the same passage.",
+    "scores": {
+      "decision": 0,
+      "sources": 0,
+      "quotes": [],
+      "grounded": null,
+      "arithmetic": null,
+      "pass": false
+    },
+    "spans": [
+      {
+        "id": 1,
+        "parent": 9,
+        "name": "catalog",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "detail": "Cutoff 2026-12-07",
+          "fi.span.kind": "RETRIEVER",
+          "result": "1 of 1 documents in time"
+        }
+      },
+      {
+        "id": 2,
+        "parent": 9,
+        "name": "read",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "detail": "I7 · primary",
+          "fi.span.kind": "RETRIEVER",
+          "result": "1 page(s)"
+        }
+      },
+      {
+        "id": 3,
+        "parent": 9,
+        "name": "rank",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "detail": "BM25 over available copies",
+          "fi.span.kind": "RETRIEVER",
+          "result": "I7 1.15"
+        }
+      },
+      {
+        "id": 4,
+        "parent": 9,
+        "name": "propose",
+        "status": {
+          "code": 2,
+          "message": "Missing a row for Birch on hike."
+        },
+        "attributes": {
+          "detail": "First match per model",
+          "fi.span.kind": "TOOL"
+        }
+      },
+      {
+        "id": 5,
+        "parent": 9,
+        "name": "resolve",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "detail": "Follow full replacements and exclude briefs",
+          "fi.span.kind": "TOOL",
+          "result": "Current sources: I7"
+        }
+      },
+      {
+        "id": 6,
+        "parent": 9,
+        "name": "extract",
+        "status": {
+          "code": 2,
+          "message": "I7 p.1 L1 · Ambiguous number in prose. Supply the study, split and sample in the same passage."
+        },
+        "attributes": {
+          "detail": "I7 · Bind study, split, sample and methods",
+          "fi.span.kind": "TOOL"
+        }
+      },
+      {
+        "id": 7,
+        "parent": 9,
+        "name": "handoff",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "detail": "Editorial decision",
+          "fi.span.kind": "TOOL",
+          "result": "abstain · I7 p.1 L1 · Ambiguous number in prose. Supply the study, split and sample in the same passage."
+        }
+      },
+      {
+        "id": 8,
+        "parent": 9,
+        "name": "evaluate",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "fi.span.kind": "EVALUATOR",
+          "detail": "Future AGI · local equals and contains",
+          "eval.pass": false,
+          "eval.verdict": 0,
+          "eval.sources": 0,
+          "eval.quote_count": 0,
+          "eval.local": true,
+          "result": "Verdict 0/1 · sources 0/1 · citations 0/0 · miss"
+        }
+      },
+      {
+        "id": 9,
+        "parent": null,
+        "name": "margin.guarded",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "case.id": "format-trails",
+          "fi.span.kind": "AGENT",
+          "verdict": "abstain",
+          "eval.pass": false
+        }
+      }
+    ]
+  },
+  "format-corridors": {
+    "expected": "refuted",
+    "observed": "abstain",
+    "reason": "Missing a row for West on floor-1.",
+    "scores": {
+      "decision": 0,
+      "sources": 0,
+      "quotes": [],
+      "grounded": null,
+      "arithmetic": null,
+      "pass": false
+    },
+    "spans": [
+      {
+        "id": 1,
+        "parent": 10,
+        "name": "catalog",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "detail": "Cutoff 2026-11-03",
+          "fi.span.kind": "RETRIEVER",
+          "result": "1 of 1 documents in time"
+        }
+      },
+      {
+        "id": 2,
+        "parent": 10,
+        "name": "read",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "detail": "K1 · primary",
+          "fi.span.kind": "RETRIEVER",
+          "result": "1 page(s)"
+        }
+      },
+      {
+        "id": 3,
+        "parent": 10,
+        "name": "rank",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "detail": "BM25 over available copies",
+          "fi.span.kind": "RETRIEVER",
+          "result": "K1 1.15"
+        }
+      },
+      {
+        "id": 4,
+        "parent": 10,
+        "name": "propose",
+        "status": {
+          "code": 2,
+          "message": "Missing a row for West on floor-1."
+        },
+        "attributes": {
+          "detail": "First match per model",
+          "fi.span.kind": "TOOL"
+        }
+      },
+      {
+        "id": 5,
+        "parent": 10,
+        "name": "resolve",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "detail": "Follow full replacements and exclude briefs",
+          "fi.span.kind": "TOOL",
+          "result": "Current sources: K1"
+        }
+      },
+      {
+        "id": 6,
+        "parent": 10,
+        "name": "extract",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "detail": "K1 · Bind study, split, sample and methods",
+          "fi.span.kind": "TOOL",
+          "result": "No matching observations"
+        }
+      },
+      {
+        "id": 7,
+        "parent": 10,
+        "name": "verify",
+        "status": {
+          "code": 2,
+          "message": "Missing a row for West on floor-1."
+        },
+        "attributes": {
+          "detail": "Check agreement, denominators and exact inequality",
+          "fi.span.kind": "TOOL"
+        }
+      },
+      {
+        "id": 8,
+        "parent": 10,
+        "name": "handoff",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "detail": "Editorial decision",
+          "fi.span.kind": "TOOL",
+          "result": "abstain · Missing a row for West on floor-1."
+        }
+      },
+      {
+        "id": 9,
+        "parent": 10,
+        "name": "evaluate",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "fi.span.kind": "EVALUATOR",
+          "detail": "Future AGI · local equals and contains",
+          "eval.pass": false,
+          "eval.verdict": 0,
+          "eval.sources": 0,
+          "eval.quote_count": 0,
+          "eval.local": true,
+          "result": "Verdict 0/1 · sources 0/1 · citations 0/0 · miss"
+        }
+      },
+      {
+        "id": 10,
+        "parent": null,
+        "name": "margin.guarded",
+        "status": {
+          "code": 0
+        },
+        "attributes": {
+          "case.id": "format-corridors",
+          "fi.span.kind": "AGENT",
+          "verdict": "abstain",
+          "eval.pass": false
+        }
+      }
+    ]
+  }
+}

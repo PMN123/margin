@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Margin · Research claim review</title>
+<style>/*STYLE*/</style></head>
+<body>
+<header><div class="wrap head">
+  <div class="logo"><svg aria-hidden="true" width="33" height="34" viewBox="0 0 33 34"><path fill="currentColor" d="M0 1h8v32H0zm12 0h8v32h-8z"/><path fill="#db572e" d="M24 1h8L21 33h-8z"/></svg>Margin</div>
+  <nav aria-label="Workspace"><button id="deskTab" aria-pressed="true">Review desk</button><button id="pairsTab" aria-pressed="false">Check runs</button><button id="benchTab" aria-pressed="false">Benchmark</button></nav>
+  <div class="local"><span></span>Offline<button class="primary" id="compose">+ New review</button></div>
+</div></header>
+<main class="wrap">
+<section id="desk">
+  <div class="shelf">
+    <div class="choose">
+      <span class="number" id="counter"></span>
+      <label><select id="packet" aria-label="Select a case"></select><span aria-hidden="true">⌄</span></label>
+    </div>
+    <div id="shortcuts" class="shortcuts"></div>
+  </div>
+  <div class="columns">
+    <article class="decision">
+      <div class="line"><span class="tag">Exact-match accuracy</span><button id="reset" class="plain">↺ Reset</button></div>
+      <h1 id="claim"></h1>
+      <div class="controls">
+        <label>Lead to verify <span class="field"><input type="number" id="threshold" min="0" max="100" step=".001" required aria-label="Minimum lead in percentage points"> pp</span></label>
+        <label>As of <input type="date" id="date" required></label>
+      </div>
+      <div id="outcome" aria-live="polite"></div>
+      <div class="actions">
+        <button id="note" class="primary">Review note <span>↗</span></button>
+        <button class="plain" id="editPacket" hidden>Edit sources</button><label id="backup"><input id="archive" type="checkbox" checked> Use archive</label>
+      </div>
+    </article>
+    <aside>
+      <div class="tabs"><button id="sourceTab" aria-pressed="true">Sources</button><button id="traceTab" aria-pressed="false">Agent trace</button><small id="tools"></small></div>
+      <div id="sources"></div><div id="trace" hidden></div>
+    </aside>
+  </div>
+  <p class="hint" id="tip"></p>
+</section>
+<section id="pairs" hidden>
+  <p class="tag">Paired evaluation &nbsp; / &nbsp; Exact labels</p>
+  <h1>Does the lead hold up?</h1>
+  <p class="intro">Paste paired classifier predictions or try the measured run below. Each row must contain a case ID, the expected label and one prediction per method. All calculations stay in this page.</p>
+  <div class="columns">
+    <article class="decision">
+      <div class="line"><label class="tag" for="csv">Predictions · CSV or TSV</label><button id="example" class="plain">↺ Load measured run</button></div>
+      <textarea id="csv" spellcheck="false" autocapitalize="off" autocomplete="off" maxlength="2000000"></textarea>
+      <div class="controls">
+        <label>Study<input id="study" value="Margin" maxlength="48"></label>
+        <label>Split<input id="split" value="regression" maxlength="48"></label>
+        <label>Min. lead (pp)<input id="lead" type="number" value="53" min="0" max="100" step=".001" required></label>
+      </div>
+      <div class="actions"><button class="primary" id="analyze">Check claim →</button><button class="plain" id="clearRows">Clear inputs</button></div>
+    </article>
+    <aside id="findings" aria-live="polite"></aside>
+  </div>
+  <details class="record"><summary>Input format and interpretation</summary>
+    <p>Start with <code>id,expected,Candidate,Baseline</code>. The last two headings name the methods. Use letters, digits or hyphens for method, study and split names. Use one row per unique example, from 2 to 10,000 rows. IDs and unquoted fields are trimmed. Labels preserve case and spaces inside quotes. Double a quote to escape it. Embedded line breaks and blank labels are rejected. Use an explicit label for abstentions.</p>
+    <p>Use one complete, frozen test split. The app cannot detect omitted rows or validate the reference labels. The single-row check drops each case in turn. It measures sensitivity, without estimating a confidence interval. Use only non-sensitive data you can review locally.</p>
+  </details>
+</section>
+<section id="bench" hidden>
+  <p class="tag">Offline evaluation &nbsp; / &nbsp; Future AGI</p>
+  <h1>Which claims survived review?</h1>
+  <div class="shortcuts" id="slices" aria-label="Evaluation suites"></div><div id="scores"></div>
+  <div class="line filterbar"><h2>Case ledger</h2><div class="shortcuts" id="filters"></div></div>
+  <div id="ledger"></div>
+</section>
+<footer><span>Margin &nbsp; / &nbsp; Local research review</span><span>Problem 05 &nbsp; · &nbsp; Research &amp; knowledge work</span></footer>
+</main>
+<dialog id="editor" aria-labelledby="editorTitle">
+  <div class="line"><span class="tag">Local input · stays in this page</span><button type="button" id="closeEditor" class="plain" aria-label="Close source editor">✕</button></div>
+  <h2 id="editorTitle">Check a new claim</h2>
+  <p class="description">Paste exact counts for two methods on one test set. Select an example to see the supported wording.</p>
+  <div id="templates" class="shortcuts" aria-label="Load synthetic examples"></div>
+  <div class="editor-fields">
+    <label>Study<input id="studyName" maxlength="48" required></label>
+    <label>Split<input id="splitName" maxlength="48" required></label>
+    <label>Lead (pp)<input id="floor" type="number" min="0" max="100" step="0.001" required></label>
+    <label>Candidate<input id="methodA" maxlength="48" required></label>
+    <label>Reference<input id="methodB" maxlength="48" required></label>
+    <label>As of<input id="cutoff" type="date" required></label>
+  </div>
+  <div class="line"><label for="sourceText" class="editor-caption">Paper excerpt</label><label class="editor-date">Published<input id="issued" type="date" required></label></div>
+  <textarea id="sourceText" rows="4" spellcheck="false" autocapitalize="off" maxlength="30000"></textarea>
+  <label class="tick"><input type="checkbox" id="withCorrection"> Add a correction that replaces the full table</label>
+  <div id="revision" hidden>
+    <div class="line"><label for="replacement" class="editor-caption">Corrected excerpt</label><label class="editor-date">Published<input type="date" id="revised"></label></div>
+    <textarea id="replacement" rows="3" spellcheck="false" autocapitalize="off" maxlength="30000"></textarea>
+    <label class="tick"><input type="checkbox" id="archiveOnly"> Only the archive copy is available</label>
+  </div>
+  <p class="description" id="editorHelp">Names are case-sensitive. Use letters, digits and hyphens. A line containing only <code>---</code> starts a new page.</p>
+  <p role="alert" id="editorError"></p>
+  <div class="actions"><button class="primary" id="runReview">Check claim →</button><button class="plain" id="clearPacket">Clear local review</button></div>
+</dialog>
+<dialog id="memo" aria-labelledby="noteTitle"><div class="line"><span class="tag">Private draft · Human review required</span><button class="plain" id="close" aria-label="Close note">✕</button></div><div id="prose"></div><div class="actions"><button id="done" class="primary">Return to review</button><button id="savePacket" class="plain">Save review JSON ↓</button></div></dialog>
+<script>/*SCRIPT*/</script>
+</body></html>

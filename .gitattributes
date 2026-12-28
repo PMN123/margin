@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+*.mp4 binary
+corpus/archive/C2.txt -text

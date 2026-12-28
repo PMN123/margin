@@ -1,0 +1,21 @@
+
+MARGIN   /   Synthetic review   /   2026-12-20
+Finch scores at least 5 percentage points above Heron on Lantern (holdout).
+
+  catalog   Cutoff 2026-12-20  →  2 of 2 documents in time
+  read      P1 · primary  →  2 page(s)
+! read      C2 · primary  →  ENOENT · primary/C2.txt
+  rank      BM25 over available copies  →  P1 1.42
+  propose   First match per model  →  supported · 8 pp from P1
+  resolve   Follow full replacements and exclude briefs  →  Current sources: C2
+  read      C2 · archive  →  2 page(s)
+  extract   C2 · Bind study, split, sample and methods  →  row p.2 L5 · Finch 164/200 · row p.2 L6 · Heron 158/200
+  verify    Check agreement, denominators and exact inequality  →  The exact gap falls below the 5 point threshold.
+  handoff   Editorial decision  →  refuted · The exact gap falls below the 5 point threshold.
+
+REFUTED   The exact gap falls below the 5 point threshold.
+100 × (164 − 158) / 200 = 3 pp
+[C2 p.2 L5] Lantern | holdout | Finch | 164/200
+[C2 p.2 L6] Lantern | holdout | Heron | 158/200
+
+TraceAI · 12 local spans   /   Future AGI verdict + evidence · PASS

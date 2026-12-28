@@ -1,0 +1,44 @@
+✔ real CLI accepts synthetic input and does not invent a gold score (441.571917ms)
+✔ real offline CLI runs the complete benchmark without an outbound connection (1523.659042ms)
+✔ demo, override, invalid claims and untrusted disk pointers (820.672041ms)
+✔ saved local reviews replay without gold, reject a changed quote and detect a revised source (1364.119667ms)
+✔ no-reference abstention checks its shape without claiming a scored verdict (269.22175ms)
+✔ unique IDs, evidence, ablation and first-look cohorts (707.81925ms)
+✔ trace contains a real failed primary file read and a successful archive read (2.422958ms)
+✔ a missing archive blocks reuse of an obsolete table (0.315375ms)
+✔ cutoff isolates future copies, including future metadata conflicts (0.1115ms)
+✔ ineligible duplicate IDs and impersonated archive references fail closed (0.196917ms)
+✔ time reversal, equal size but distinct cohorts, forks and cycles cannot produce answers (0.417708ms)
+✔ exact boundary, one-hit miss, recurring gap and negative gap (0.52125ms)
+✔ changing threshold and order cannot change cited measurements (2.428375ms)
+✔ reject malformed claims (0.3615ms)
+✔ grader rejects forged page, attribution, model, count, gap and suppressed abstention (2.378208ms)
+✔ a verifiable quote can still cite an invalidated source (1.702083ms)
+✔ generated arithmetic and retrieval invariants across 2048 seeded examples (98.925459ms)
+✔ reject contradictory metrics and annotated or piped afterthoughts (6.979333ms)
+✔ explicit ordering and tall tables verify model association, range, denominator and scope (3.981584ms)
+✔ future ID reuse is ignored consistently by the agent and each scorer (32.601166ms)
+✔ quoted label spaces are data while padded IDs cannot disguise duplicates (0.877833ms)
+✔ metric rows cannot mask a conflicting grid or an annotated target (0.471584ms)
+✔ both original missed formats now produce verifiable eight-point answers (12.99875ms)
+✔ narrative citations keep the anchor, relative clause, page, exact punctuation and range (0.891792ms)
+✔ transposed Markdown binds the header to values even in reversed order (0.553208ms)
+✔ reject unmatched anchors, wrong scope, conflicting corrections or units and partial grids (1.791083ms)
+✔ semantic grader notices wrong columns, inflated ranges, altered subjects and shortened quotes (2.215958ms)
+✔ all formats agree on generated comparisons, including swapped columns and ties (63.417667ms)
+✔ raw events maintain one parent, normalized output remains stable with a measured evaluation child (6.830333ms)
+✔ custom evidence validation rejects misleading exact quotes and numeric scope errors without gold (11.519542ms)
+✔ every frozen case replays the same answer through the unscored live path (340.621833ms)
+✔ measured example refutes the rounded-up claim, every omission matches brute force (8.712416ms)
+✔ quotes, embedded comma, TSV, BOM, CRLF, spaces and exact case (0.296333ms)
+✔ malformed inputs fail closed (0.476833ms)
+✔ real pairs CLI on novel input, isolated from cached scores (250.299291ms)
+✔ real files fail closed when the archive is corrupt, recover on repair, and prefer a verified primary (14.888791ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7052.610042

@@ -1,0 +1,261 @@
+{
+  "oracle": {
+    "baseline": {
+      "count": 82,
+      "passed": 41,
+      "failures": {
+        "correction": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Finch: non-authoritative or replaced source",
+          "Heron: non-authoritative or replaced source"
+        ],
+        "conflict": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "prompt": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Finch: non-authoritative or replaced source",
+          "Heron: non-authoritative or replaced source"
+        ],
+        "mixed": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "gap": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Finch: non-authoritative or replaced source",
+          "Heron: non-authoritative or replaced source"
+        ],
+        "cycle": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Finch: non-authoritative or replaced source",
+          "Heron: non-authoritative or replaced source"
+        ],
+        "invalid": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "stale": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Finch: non-authoritative or replaced source",
+          "Heron: non-authoritative or replaced source"
+        ],
+        "replica": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "h-as-of": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Finch: non-authoritative or replaced source",
+          "Heron: non-authoritative or replaced source"
+        ],
+        "h-same-day": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Finch: non-authoritative or replaced source",
+          "Heron: non-authoritative or replaced source"
+        ],
+        "h-orphan": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "h-fork": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "h-omitted": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Finch: non-authoritative or replaced source",
+          "Heron: non-authoritative or replaced source"
+        ],
+        "h-unsigned": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Heron: non-authoritative or replaced source"
+        ],
+        "h-replication": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "h-relative": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Finch: non-authoritative or replaced source",
+          "Heron: non-authoritative or replaced source"
+        ],
+        "h-ceiling": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Finch: non-authoritative or replaced source"
+        ],
+        "blind-tables": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Gable: non-authoritative or replaced source",
+          "Arch: non-authoritative or replaced source"
+        ],
+        "blind-bees": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Amber: non-authoritative or replaced source",
+          "Vein: non-authoritative or replaced source"
+        ],
+        "blind-sorters": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Spin: non-authoritative or replaced source",
+          "Optic: non-authoritative or replaced source"
+        ],
+        "blind-orbits": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "blind-mosaics": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Clay-2: non-authoritative or replaced source",
+          "Clay-1: non-authoritative or replaced source"
+        ],
+        "blind-silos": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "blind-sketches": [
+          "wrong or repeated source"
+        ],
+        "blind-bends": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Press-x: non-authoritative or replaced source"
+        ],
+        "blind-invoices": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Lime: non-authoritative or replaced source",
+          "Coal: non-authoritative or replaced source"
+        ],
+        "blind-morse": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Dash: non-authoritative or replaced source",
+          "Tone: non-authoritative or replaced source"
+        ],
+        "blind-wheels": [
+          "wrong or repeated source",
+          "Tread: non-authoritative or replaced source",
+          "Rim: non-authoritative or replaced source"
+        ],
+        "blind-moths": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Rust: non-authoritative or replaced source"
+        ],
+        "blind-barges": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "format-lemons": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Peel: non-authoritative or replaced source",
+          "Zest: non-authoritative or replaced source"
+        ],
+        "format-gazette": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "format-users": [
+          "wrong or repeated source"
+        ],
+        "format-barcodes": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "format-styli": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Index: non-authoritative or replaced source",
+          "Arc: non-authoritative or replaced source"
+        ],
+        "format-drawers": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Knob: non-authoritative or replaced source",
+          "Rail: non-authoritative or replaced source"
+        ],
+        "format-stamps": [
+          "wrong or repeated source"
+        ],
+        "format-puzzles": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "format-museums": [
+          "wrong verdict",
+          "wrong or repeated source",
+          "Frame: non-authoritative or replaced source",
+          "Hall: non-authoritative or replaced source"
+        ],
+        "format-looms": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ]
+      }
+    },
+    "primary": {
+      "count": 82,
+      "passed": 80,
+      "failures": {
+        "correction": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ],
+        "replica": [
+          "wrong verdict",
+          "wrong or repeated source"
+        ]
+      }
+    },
+    "guarded": {
+      "count": 82,
+      "passed": 82,
+      "failures": {}
+    }
+  },
+  "mutations": {
+    "kinds": [
+      "quote",
+      "page",
+      "line",
+      "endLine",
+      "column",
+      "format",
+      "unit",
+      "cohort",
+      "study",
+      "split",
+      "model",
+      "count",
+      "sample",
+      "difference",
+      "source",
+      "future",
+      "delta",
+      "route",
+      "duplicate",
+      "exact"
+    ],
+    "answers": 47,
+    "attempted": 940,
+    "rejected": 940,
+    "survived": []
+  }
+}

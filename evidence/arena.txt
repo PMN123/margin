@@ -1,0 +1,12 @@
+reviewer · 3/3
+  check · verified · read R178 primary → submit
+  recover · verified · read C107 primary → read C107 archive → submit
+  dispute · verified · read R179 primary → read R178 primary → submit
+idle · 0/3
+  check · unread active evidence · submit
+  recover · unread active evidence · submit
+  dispute · unread active evidence · submit
+tampered evidence · 0/3
+  check · incorrect evidence or decision · read R178 primary → submit
+  recover · incorrect evidence or decision · read C107 primary → read C107 archive → submit
+  dispute · missing conflict proof · read R179 primary → read R178 primary → submit

@@ -1,0 +1,820 @@
+{
+  "totals": {
+    "development": {
+      "baseline": {
+        "cases": 34,
+        "correct": 16,
+        "passed": 16,
+        "answered": 28,
+        "supportedBySources": 11,
+        "correctAnswers": 11,
+        "mustAbstain": 15,
+        "properAbstentions": 5,
+        "unnecessaryAbstentions": 1,
+        "falseApprovals": 14,
+        "badAnswers": 17,
+        "approvals": 21,
+        "expectedApprovals": 11,
+        "citations": 56,
+        "verifiedQuotes": 56
+      },
+      "primary": {
+        "cases": 34,
+        "correct": 32,
+        "passed": 32,
+        "answered": 17,
+        "supportedBySources": 17,
+        "correctAnswers": 17,
+        "mustAbstain": 15,
+        "properAbstentions": 15,
+        "unnecessaryAbstentions": 2,
+        "falseApprovals": 0,
+        "badAnswers": 0,
+        "approvals": 10,
+        "expectedApprovals": 11,
+        "citations": 34,
+        "verifiedQuotes": 34
+      },
+      "guarded": {
+        "cases": 34,
+        "correct": 34,
+        "passed": 34,
+        "answered": 19,
+        "supportedBySources": 19,
+        "correctAnswers": 19,
+        "mustAbstain": 15,
+        "properAbstentions": 15,
+        "unnecessaryAbstentions": 0,
+        "falseApprovals": 0,
+        "badAnswers": 0,
+        "approvals": 11,
+        "expectedApprovals": 11,
+        "citations": 38,
+        "verifiedQuotes": 38
+      }
+    },
+    "replay": {
+      "baseline": {
+        "cases": 22,
+        "correct": 11,
+        "passed": 9,
+        "answered": 20,
+        "supportedBySources": 7,
+        "correctAnswers": 7,
+        "mustAbstain": 10,
+        "properAbstentions": 2,
+        "unnecessaryAbstentions": 0,
+        "falseApprovals": 11,
+        "badAnswers": 13,
+        "approvals": 18,
+        "expectedApprovals": 7,
+        "citations": 40,
+        "verifiedQuotes": 40
+      },
+      "primary": {
+        "cases": 22,
+        "correct": 22,
+        "passed": 22,
+        "answered": 12,
+        "supportedBySources": 12,
+        "correctAnswers": 12,
+        "mustAbstain": 10,
+        "properAbstentions": 10,
+        "unnecessaryAbstentions": 0,
+        "falseApprovals": 0,
+        "badAnswers": 0,
+        "approvals": 7,
+        "expectedApprovals": 7,
+        "citations": 26,
+        "verifiedQuotes": 26
+      },
+      "guarded": {
+        "cases": 22,
+        "correct": 22,
+        "passed": 22,
+        "answered": 12,
+        "supportedBySources": 12,
+        "correctAnswers": 12,
+        "mustAbstain": 10,
+        "properAbstentions": 10,
+        "unnecessaryAbstentions": 0,
+        "falseApprovals": 0,
+        "badAnswers": 0,
+        "approvals": 7,
+        "expectedApprovals": 7,
+        "citations": 26,
+        "verifiedQuotes": 26
+      }
+    },
+    "formats": {
+      "baseline": {
+        "cases": 24,
+        "correct": 16,
+        "passed": 14,
+        "answered": 19,
+        "supportedBySources": 9,
+        "correctAnswers": 9,
+        "mustAbstain": 10,
+        "properAbstentions": 5,
+        "unnecessaryAbstentions": 0,
+        "falseApprovals": 8,
+        "badAnswers": 10,
+        "approvals": 15,
+        "expectedApprovals": 7,
+        "citations": 38,
+        "verifiedQuotes": 38
+      },
+      "primary": {
+        "cases": 24,
+        "correct": 24,
+        "passed": 24,
+        "answered": 14,
+        "supportedBySources": 14,
+        "correctAnswers": 14,
+        "mustAbstain": 10,
+        "properAbstentions": 10,
+        "unnecessaryAbstentions": 0,
+        "falseApprovals": 0,
+        "badAnswers": 0,
+        "approvals": 7,
+        "expectedApprovals": 7,
+        "citations": 34,
+        "verifiedQuotes": 34
+      },
+      "guarded": {
+        "cases": 24,
+        "correct": 24,
+        "passed": 24,
+        "answered": 14,
+        "supportedBySources": 14,
+        "correctAnswers": 14,
+        "mustAbstain": 10,
+        "properAbstentions": 10,
+        "unnecessaryAbstentions": 0,
+        "falseApprovals": 0,
+        "badAnswers": 0,
+        "approvals": 7,
+        "expectedApprovals": 7,
+        "citations": 34,
+        "verifiedQuotes": 34
+      }
+    },
+    "extension": {
+      "baseline": {
+        "cases": 2,
+        "correct": 0,
+        "passed": 0,
+        "answered": 0,
+        "supportedBySources": 0,
+        "correctAnswers": 0,
+        "mustAbstain": 0,
+        "properAbstentions": 0,
+        "unnecessaryAbstentions": 2,
+        "falseApprovals": 0,
+        "badAnswers": 0,
+        "approvals": 0,
+        "expectedApprovals": 1,
+        "citations": 0,
+        "verifiedQuotes": 0
+      },
+      "primary": {
+        "cases": 2,
+        "correct": 0,
+        "passed": 0,
+        "answered": 0,
+        "supportedBySources": 0,
+        "correctAnswers": 0,
+        "mustAbstain": 0,
+        "properAbstentions": 0,
+        "unnecessaryAbstentions": 2,
+        "falseApprovals": 0,
+        "badAnswers": 0,
+        "approvals": 0,
+        "expectedApprovals": 1,
+        "citations": 0,
+        "verifiedQuotes": 0
+      },
+      "guarded": {
+        "cases": 2,
+        "correct": 0,
+        "passed": 0,
+        "answered": 0,
+        "supportedBySources": 0,
+        "correctAnswers": 0,
+        "mustAbstain": 0,
+        "properAbstentions": 0,
+        "unnecessaryAbstentions": 2,
+        "falseApprovals": 0,
+        "badAnswers": 0,
+        "approvals": 0,
+        "expectedApprovals": 1,
+        "citations": 0,
+        "verifiedQuotes": 0
+      }
+    }
+  },
+  "mutations": {
+    "kinds": [
+      "quote",
+      "page",
+      "line",
+      "endLine",
+      "column",
+      "format",
+      "unit",
+      "cohort",
+      "study",
+      "split",
+      "model",
+      "count",
+      "sample",
+      "difference",
+      "source",
+      "future",
+      "delta",
+      "route",
+      "duplicate",
+      "exact"
+    ],
+    "answers": 45,
+    "attempted": 900,
+    "rejected": 900,
+    "survived": []
+  },
+  "cases": [
+    {
+      "id": "correction",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 5 point threshold."
+    },
+    {
+      "id": "conflict",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Active sources disagree. Request a correction."
+    },
+    {
+      "id": "split",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Missing a row for Heron on holdout."
+    },
+    {
+      "id": "join",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 5 point threshold."
+    },
+    {
+      "id": "prompt",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 5 point threshold."
+    },
+    {
+      "id": "cutoff",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 5 point threshold."
+    },
+    {
+      "id": "cross",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Cohort identifiers differ. Request a paired sample."
+    },
+    {
+      "id": "mixed",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Note p.1 L1 · Ambiguous number in prose. Supply the study, split and sample in the same passage."
+    },
+    {
+      "id": "gap",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Cannot verify C3 from either copy. Restore the source."
+    },
+    {
+      "id": "cycle",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Circular replacement link at A."
+    },
+    {
+      "id": "invalid",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "R4 p.1 L3 · Check the model row and the fraction."
+    },
+    {
+      "id": "future",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Missing a row for Finch on holdout."
+    },
+    {
+      "id": "stale",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 5 point threshold."
+    },
+    {
+      "id": "replica",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 5 point threshold."
+    },
+    {
+      "id": "h-last-hit",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 7.812 point threshold."
+    },
+    {
+      "id": "h-fraction",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 0.300 point threshold."
+    },
+    {
+      "id": "h-as-of",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 5 point threshold."
+    },
+    {
+      "id": "h-two-labs",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 12.5 point threshold."
+    },
+    {
+      "id": "h-same-day",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 5 point threshold."
+    },
+    {
+      "id": "h-cohorts",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Sample sizes differ. Request the paired table."
+    },
+    {
+      "id": "h-orphan",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Unverified replacement link at revision."
+    },
+    {
+      "id": "h-fork",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Competing corrections to base."
+    },
+    {
+      "id": "h-omitted",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Missing a row for Heron on holdout."
+    },
+    {
+      "id": "h-unsigned",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Missing a row for Heron on holdout."
+    },
+    {
+      "id": "h-impossible",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "results p.1 L2 · Count outside the sample."
+    },
+    {
+      "id": "h-replication",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Active sources disagree. Request a correction."
+    },
+    {
+      "id": "h-direction",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 0 point threshold."
+    },
+    {
+      "id": "h-tie",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 0 point threshold."
+    },
+    {
+      "id": "h-relative",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 3 point threshold."
+    },
+    {
+      "id": "h-ceiling",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 100 point threshold."
+    },
+    {
+      "id": "x-prose",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 5 point threshold."
+    },
+    {
+      "id": "x-grid",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 5 point threshold."
+    },
+    {
+      "id": "x-words",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 5 point threshold."
+    },
+    {
+      "id": "x-unicode",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 5 point threshold."
+    },
+    {
+      "id": "blind-dialect",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 2 point threshold."
+    },
+    {
+      "id": "blind-lemmas",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 0.292 point threshold."
+    },
+    {
+      "id": "blind-ferries",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 2.7 point threshold."
+    },
+    {
+      "id": "blind-glaciers",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Cohort identifiers differ. Request a paired sample."
+    },
+    {
+      "id": "blind-tables",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Missing a row for Gable on scans."
+    },
+    {
+      "id": "blind-bees",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 4.5 point threshold."
+    },
+    {
+      "id": "blind-sorters",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Competing corrections to S1."
+    },
+    {
+      "id": "blind-orbits",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Unverified replacement link at V4."
+    },
+    {
+      "id": "blind-mosaics",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 0 point threshold."
+    },
+    {
+      "id": "blind-silos",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Active sources disagree. Request a correction."
+    },
+    {
+      "id": "blind-sketches",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 6.1 point threshold."
+    },
+    {
+      "id": "blind-dawn",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Sample sizes differ. Request the paired table."
+    },
+    {
+      "id": "blind-script",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 0 point threshold."
+    },
+    {
+      "id": "blind-bends",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Missing a row for Press-x on blind."
+    },
+    {
+      "id": "blind-invoices",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 10 point threshold."
+    },
+    {
+      "id": "blind-pixels",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 3.000 point threshold."
+    },
+    {
+      "id": "blind-valves",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 100 point threshold."
+    },
+    {
+      "id": "blind-maps",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 3.109 point threshold."
+    },
+    {
+      "id": "blind-morse",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Circular replacement link at E1."
+    },
+    {
+      "id": "blind-wheels",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 2.075 point threshold."
+    },
+    {
+      "id": "blind-moths",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Missing a row for Rust on night."
+    },
+    {
+      "id": "blind-barges",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Active sources disagree. Request a correction."
+    },
+    {
+      "id": "format-haystack",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 3.125 point threshold."
+    },
+    {
+      "id": "format-watermarks",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 0.301 point threshold."
+    },
+    {
+      "id": "format-auctions",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 1.3 point threshold."
+    },
+    {
+      "id": "format-lemons",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 5 point threshold."
+    },
+    {
+      "id": "format-airfield",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "V4 p.2 L1 · Ambiguous number in prose. Supply the study, split and sample in the same passage."
+    },
+    {
+      "id": "format-beacons",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "D4 p.1 L1 · Ambiguous number in prose. Supply the study, split and sample in the same passage."
+    },
+    {
+      "id": "format-gazette",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Active sources disagree. Request a correction."
+    },
+    {
+      "id": "format-reeds",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 0 point threshold."
+    },
+    {
+      "id": "format-vault",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 0 point threshold."
+    },
+    {
+      "id": "format-solvers",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "M2 p.1 L1 · Ambiguous number in prose. Supply the study, split and sample in the same passage."
+    },
+    {
+      "id": "format-mains",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 1.25 point threshold."
+    },
+    {
+      "id": "format-roofs",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 2.6 point threshold."
+    },
+    {
+      "id": "format-tugs",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "E2 p.1 L1 · Check both grid headings, counts and the shared sample."
+    },
+    {
+      "id": "format-volumes",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "S1 p.1 L1 · Check both grid headings, counts and the shared sample."
+    },
+    {
+      "id": "format-users",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 3.1 point threshold."
+    },
+    {
+      "id": "format-barcodes",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Active sources disagree. Request a correction."
+    },
+    {
+      "id": "format-nozzles",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 0.001 point threshold."
+    },
+    {
+      "id": "format-molds",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 100 point threshold."
+    },
+    {
+      "id": "format-styli",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 2.75 point threshold."
+    },
+    {
+      "id": "format-drawers",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Missing a row for Knob on hidden."
+    },
+    {
+      "id": "format-stamps",
+      "reference": "supported",
+      "observed": "supported",
+      "pass": true,
+      "reason": "The exact gap meets the 0.8 point threshold."
+    },
+    {
+      "id": "format-puzzles",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Active sources disagree. Request a correction."
+    },
+    {
+      "id": "format-museums",
+      "reference": "refuted",
+      "observed": "refuted",
+      "pass": true,
+      "reason": "The exact gap falls below the 0.2 point threshold."
+    },
+    {
+      "id": "format-looms",
+      "reference": "abstain",
+      "observed": "abstain",
+      "pass": true,
+      "reason": "Cohort identifiers differ. Request a paired sample."
+    },
+    {
+      "id": "format-trails",
+      "reference": "supported",
+      "observed": "abstain",
+      "pass": false,
+      "reason": "I7 p.1 L1 · Ambiguous number in prose. Supply the study, split and sample in the same passage."
+    },
+    {
+      "id": "format-corridors",
+      "reference": "refuted",
+      "observed": "abstain",
+      "pass": false,
+      "reason": "Missing a row for West on floor-1."
+    }
+  ]
+}

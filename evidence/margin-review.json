@@ -1,0 +1,67 @@
+{
+  "claim": {
+    "study": "Mica",
+    "split": "test",
+    "a": "Orchid",
+    "b": "Elm",
+    "min": "10",
+    "asOf": "2026-12-27"
+  },
+  "docs": [
+    {
+      "id": "Paper",
+      "kind": "paper",
+      "day": "2026-12-02",
+      "body": "Mica | test | Elm | Orchid\nExact matches | 100 items | 86 | 97"
+    }
+  ],
+  "decision": {
+    "verdict": "supported",
+    "reason": "The exact gap meets the 10 point threshold.",
+    "sources": [
+      "Paper"
+    ],
+    "citations": [
+      {
+        "id": "Paper",
+        "page": 1,
+        "line": 1,
+        "endLine": 2,
+        "format": "grid",
+        "column": 3,
+        "quote": "Mica | test | Elm | Orchid\nExact matches | 100 items | 86 | 97",
+        "model": "Elm",
+        "hits": 86,
+        "n": 100,
+        "unit": "items",
+        "valid": true,
+        "route": "primary",
+        "cohort": null
+      },
+      {
+        "id": "Paper",
+        "page": 1,
+        "line": 1,
+        "endLine": 2,
+        "format": "grid",
+        "column": 4,
+        "quote": "Mica | test | Elm | Orchid\nExact matches | 100 items | 86 | 97",
+        "model": "Orchid",
+        "hits": 97,
+        "n": 100,
+        "unit": "items",
+        "valid": true,
+        "route": "primary",
+        "cohort": null
+      }
+    ],
+    "counts": [
+      97,
+      86
+    ],
+    "n": 100,
+    "diff": 11,
+    "delta": "11",
+    "exact": true
+  }
+}
